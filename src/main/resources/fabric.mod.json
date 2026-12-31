@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "harvestreplant",
+  "version": "${version}",
+  "name": "Harvest & Replant",
+  "description": "Server-authoritative right-click crop harvesting and automatic replanting while preserving vanilla left-click and immature crop interactions for Fabric 26+.",
+  "authors": [
+    "yatztaki"
+  ],
+  "contact": {
+    "homepage": "https://github.com/PLeeeX/harvest-replant",
+    "sources": "https://github.com/PLeeeX/harvest-replant",
+    "issues": "https://github.com/PLeeeX/harvest-replant/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/harvestreplant/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.harvestreplant.HarvestReplantMod"
+    ],
+    "server": [
+      "com.harvestreplant.HarvestReplantServerMod"
+    ],
+    "client": [
+      "com.harvestreplant.client.HarvestReplantClientMod"
+    ]
+  },
+  "mixins": [
+    "harvestreplant.mixins.json",
+    {
+      "config": "harvestreplant.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": ">=26.3 <27.0",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

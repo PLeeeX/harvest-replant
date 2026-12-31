@@ -1,0 +1,11 @@
+{
+  "command.harvestreplant.header": "=== Harvest & Replant 設定ステータス ===",
+  "command.harvestreplant.general": "有効状態: %s（ネザーウォート: %s / カカオ豆: %s / スニーク中無視: %s）",
+  "command.harvestreplant.tools": "ツール設定: クワ必須=%s / クワ耐久消費=%s / ツール破壊防止=%s",
+  "command.harvestreplant.seeds": "種・ドロップ: 種消費=%s / 種不足時は再播種しない=%s / 自動回収=%s / 音・演出=%s",
+  "command.harvestreplant.exclusions": "除外ブロック数: %s（設定バージョン: v%s）",
+  "command.harvestreplant.reloaded": "Harvest & Replant の設定を %s から再読み込みしました。",
+  "command.harvestreplant.reload_failed": "設定の再読み込みに失敗したため、検証済みの設定を維持しています。",
+  "command.harvestreplant.enabled": "ON",
+  "command.harvestreplant.disabled": "OFF"
+}

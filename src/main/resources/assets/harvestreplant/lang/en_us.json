@@ -1,0 +1,11 @@
+{
+  "command.harvestreplant.header": "=== Harvest & Replant Config Status ===",
+  "command.harvestreplant.general": "Enabled: %s (Nether Wart: %s, Cocoa: %s, Ignore When Sneaking: %s)",
+  "command.harvestreplant.tools": "Tools: Require Hoe=%s, Damage Hoe=%s, Prevent Tool Break=%s",
+  "command.harvestreplant.seeds": "Seeds & Drops: Consume Seed=%s, Require Seed To Replant=%s, Auto Pickup=%s, Effects=%s",
+  "command.harvestreplant.exclusions": "Excluded Blocks: %s (Config Version: v%s)",
+  "command.harvestreplant.reloaded": "Harvest & Replant configuration reloaded from %s.",
+  "command.harvestreplant.reload_failed": "Failed to reload configuration; keeping validated fallback values.",
+  "command.harvestreplant.enabled": "ON",
+  "command.harvestreplant.disabled": "OFF"
+}
